@@ -130,6 +130,12 @@ Regeln und Eintragen von Ergebnissen: [PaTiAdmin/docs/TESTING.md](https://github
   - ✅ VERIFIED 2026-11-08
   - Owner: auf der Testseite mit „Geht“ bestätigt.
 
+## Header-Icons (2026-11-21)
+
+- [ ] PT-SOCIAL-080 Schmales Fenster (z. B. senkrechte Anordnung mit kurzen Knöpfen): Maus über das Fenster → Zahnrad, Pfeil und X stehen senkrecht direkt rechts neben dem Fenster (Zahnrad oben) auf eigenem Hintergrund, nicht mehr über dem Titel „Party Social“
+- [ ] PT-SOCIAL-081 Maus vom Fenster auf die senkrechten Icons ziehen: sie bleiben sichtbar; Zahnrad öffnet das Menü, Pfeil klappt ein/aus, X blendet aus
+- [ ] PT-SOCIAL-082 Breites Fenster (waagrecht mit mehreren Knöpfen): Icons wie bisher oben rechts im Header
+
 ## PaTiSuite
 
 - [x] PT-SOCIAL-060 „Social“ erscheint in PaTiSuite (zwischen Dungeon und Alerts)

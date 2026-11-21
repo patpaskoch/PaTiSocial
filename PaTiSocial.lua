@@ -138,6 +138,11 @@ local function refresh()
         button:SetPoint("TOPLEFT", content, "TOPLEFT", PAD + point.x, -(GAP + point.y))
     end
     window:SetWidth(inner + 2 * PAD)
+    -- Too narrow for title + header icons side by side: the icons stand vertically beside the window (owner
+    -- 2026-11-21, PaTiShared Window:SetHeaderIconsVertical).
+    local needed = UI.Spacing.MD + math.ceil(UI.TextWidth(window.title)) + UI.Spacing.LG + window:HeaderIconsWidth()
+        + UI.Spacing.SM
+    window:SetHeaderIconsVertical(inner + 2 * PAD < needed)
     content:SetShown(not DB.collapsed)
     window:SetHeight(UI.Sizes.HeaderHeight + (DB.collapsed and 0 or GAP + usedHeight + PAD - GAP))
 end
