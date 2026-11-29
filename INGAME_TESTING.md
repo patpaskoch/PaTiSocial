@@ -56,9 +56,10 @@ Regeln und Eintragen von Ergebnissen: [PaTiAdmin/docs/TESTING.md](https://github
 - [x] PT-SOCIAL-014 Panel-Deckkraft 30–100 %: nur der Hintergrund ändert sich
   - ✅ VERIFIED 2026-11-08
   - Owner: auf der Testseite mit „Geht“ bestätigt.
-- [x] PT-SOCIAL-015 ••• → Einklappen: nur der Header bleibt; Ausklappen: Buttons wieder da; bleibt nach `/reload`
+- ~~PT-SOCIAL-015 ••• → Einklappen: nur der Header bleibt; Ausklappen: Buttons wieder da; bleibt nach `/reload`~~
   - ✅ VERIFIED 2026-11-08
   - Owner: auf der Testseite mit „Geht“ bestätigt.
+  - RETIRED 2026-11-29 – Owner: Einklappen/Ausklappen nicht mehr im •••-Menü, nur über den Pfeil oben rechts (seit 2026-11-25); geprüft durch PT-SUITE-170
 - [x] PT-SOCIAL-016 `/psocial reset` setzt die Position zurück
   - ✅ VERIFIED 2026-11-08
   - Owner: auf der Testseite mit „Geht“ bestätigt.
